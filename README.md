@@ -54,6 +54,17 @@ Manual review is slow and inconsistent. This system turns raw text into structur
 - Automated markdown report generation
 - Optional LLM prompt creation for advanced executive summaries
 
+
+## Tech Stack
+- Python
+- NLP
+- Scikit-learn
+- Pandas
+- NumPy
+- TF-IDF
+- NMF
+- Matplotlib
+
 ## Sample Categories
 
 - `Sanitation`
